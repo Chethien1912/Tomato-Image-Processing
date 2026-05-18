@@ -64,39 +64,6 @@ tomato-detection/
 ```
 
 ---
-
-## ⚙️ Yêu cầu & Cài đặt
-
-**Yêu cầu hệ thống:** Python 3.10+, webcam (USB hoặc tích hợp)
-
-```bash
-# 1. Clone repository
-git clone https://github.com/<your-username>/tomato-detection.git
-cd tomato-detection
-
-# 2. Tạo môi trường ảo (khuyến nghị)
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-# source .venv/bin/activate     # Linux / macOS
-
-# 3. Cài đặt thư viện
-pip install -r requirements.txt
-```
-
----
-
-## 🚀 Chạy chương trình
-
-```bash
-# Chạy detection
-python main.py
-
-# Chạy test
-pytest tests/ -v
-```
-
----
-
 ## ⌨️ Phím tắt
 
 | Phím | Chức năng |
@@ -134,7 +101,7 @@ Tất cả tham số có thể điều chỉnh trực tiếp qua trackbar khi ch
 
 ## 🔬 Thuật toán
 
-Xem chi tiết tại [docs/algorithm_explanation.md](docs/algorithm_explanation.md).
+Xem chi tiết tại [docs/algorithm_explanation.md].
 
 ```
 Frame BGR
