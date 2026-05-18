@@ -1,5 +1,9 @@
 # 🍅 Phát Hiện & Đếm Cà Chua – Hybrid Method (R-G + G)
+> **Báo cáo môn học**  
+> Trường Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh - Khoa Điện - Điện tử  
+> Năm học: 2025 - 2026
 
+---
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-green?logo=opencv)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
@@ -135,7 +139,4 @@ Frame BGR
 | Đầu ra | Số lượng quả chín / xanh + visualization |
 
 ---
-
-## 📜 License
-
-[MIT](LICENSE)
+*Trường: Đại học Công nghệ Kỹ thuật TP. HCM - Khoa: Điện - Điện tử - Năm học: 2025-2026*
